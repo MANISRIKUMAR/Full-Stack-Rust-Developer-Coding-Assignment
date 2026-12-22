@@ -303,6 +303,15 @@ Second call (`cache.hit = true`):
 
 ## Screenshots
 
+### Sign In Screen
+![Sign In Screen](screenshots/login-screen.png)
+
+### Seed Users Confirmation (`POST /seed/users`)
+![Seed Users](screenshots/seed-users.png)
+
+### Two-Factor Authentication Verification (`POST /auth/verify-2fa`)
+![Two-Factor Verification](screenshots/two-factor-verification.png)
+
 ### Admin Dashboard & Task Creation
 ![Admin Dashboard](screenshots/admin-dashboard.png)
 
